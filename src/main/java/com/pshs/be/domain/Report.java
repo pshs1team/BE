@@ -41,6 +41,13 @@ public class Report {
     @UpdateTimestamp
     private LocalDateTime updatedAt;
 
+    public Report(User user, String location, String facility, String content) {
+        this.user = user;
+        this.location = location;
+        this.facility = facility;
+        this.content = content;
+    }
+
     public void changeStatus(Status status) {
         this.status = status;
     }

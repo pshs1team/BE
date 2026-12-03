@@ -22,4 +22,9 @@ public class ReportImage {
 
     @Column(nullable = false, length = 500)
     private String imageUrl;
+
+    public ReportImage(Report report, String imageUrl) {
+        this.report = report;
+        this.imageUrl = imageUrl;
+    }
 }
